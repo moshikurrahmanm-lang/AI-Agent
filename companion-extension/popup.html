@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Mayra Companion Bridge</title>
+    <style>
+      body {
+        width: 310px;
+        margin: 0;
+        padding: 14px;
+        font-family: system-ui, -apple-system, sans-serif;
+        background: #0a0a0f;
+        color: #f4f4f8;
+      }
+      h1 {
+        font-size: 14px;
+        margin: 0 0 10px;
+        color: #c4b5fd;
+      }
+      label {
+        display: block;
+        font-size: 11px;
+        color: #9ca3af;
+        margin-bottom: 4px;
+      }
+      input {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 7px 9px;
+        border-radius: 8px;
+        border: 1px solid rgba(255, 255, 255, 0.15);
+        background: rgba(255, 255, 255, 0.06);
+        color: #fff;
+        font-size: 12px;
+        margin-bottom: 10px;
+      }
+      .row {
+        display: flex;
+        gap: 8px;
+      }
+      button {
+        flex: 1;
+        padding: 8px 10px;
+        border: 0;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 12px;
+        font-weight: 600;
+      }
+      #saveBtn {
+        background: #7c3aed;
+        color: #fff;
+      }
+      #syncBtn {
+        background: rgba(16, 185, 129, 0.25);
+        color: #a7f3d0;
+        border: 1px solid rgba(16, 185, 129, 0.45);
+      }
+      #status {
+        margin-top: 10px;
+        font-size: 11px;
+        color: #67e8f9;
+        min-height: 16px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Mayra Companion Bridge</h1>
+    <label for="serverUrl">Mayra Server URL</label>
+    <input id="serverUrl" type="url" placeholder="https://your-mayra-app.run.app" />
+    <label for="bridgeToken">Bridge Token</label>
+    <input id="bridgeToken" type="password" placeholder="Paste Bridge Token from Apps Center" />
+    <div class="row">
+      <button id="saveBtn" type="button">Save</button>
+      <button id="syncBtn" type="button">Sync Now</button>
+    </div>
+    <div id="status"></div>
+    <script src="popup.js"></script>
+  </body>
+</html>
